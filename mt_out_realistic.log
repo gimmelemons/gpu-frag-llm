@@ -1,0 +1,20 @@
+launched train (pid 4134): train.py --steps 100000 --dump-every 25 --grad-ckpt --mem-frac 0.55
+[20261106_203751] switches=1 ext_frag=0.090 largest_free=2642MiB | train: 8 PA regions (largest 3170 MiB), 35 VA+PA (largest 2976 MiB)
+launched infer (pid 4208): qwen.py --model Qwen/Qwen2.5-1.5B-Instruct --requests 100000 --max-batch 2 --max-prompt 1024 --mem-frac 0.28
+[20261106_203856] switches=33 ext_frag=0.195 largest_free=1037MiB | infer: 16 PA regions (largest 1322 MiB), 50 VA+PA (largest 1076 MiB)  train: 19 PA regions (largest 3152 MiB), 40 VA+PA (largest 2976 MiB)
+launched churn (pid 4298): churn.py --budget-mib 300 --max-mib 64 --steps 1000000 --mem-frac 0.12
+[20261106_203957] switches=38 ext_frag=0.602 largest_free=387MiB | churn: 8 PA regions (largest 102 MiB), 22 VA+PA (largest 64 MiB)  infer: 16 PA regions (largest 1322 MiB), 50 VA+PA (largest 1076 MiB)  train: 20 PA regions (largest 3152 MiB), 43 VA+PA (largest 2976 MiB)
+[20261106_204103] switches=36 ext_frag=0.579 largest_free=319MiB | churn: 8 PA regions (largest 156 MiB), 26 VA+PA (largest 54 MiB)  infer: 19 PA regions (largest 1288 MiB), 49 VA+PA (largest 1076 MiB)  train: 18 PA regions (largest 3152 MiB), 43 VA+PA (largest 2976 MiB)
+[20261106_204211] switches=36 ext_frag=0.445 largest_free=441MiB | churn: 10 PA regions (largest 110 MiB), 30 VA+PA (largest 64 MiB)  infer: 19 PA regions (largest 1288 MiB), 49 VA+PA (largest 1076 MiB)  train: 14 PA regions (largest 3152 MiB), 43 VA+PA (largest 2976 MiB)
+[20261106_204313] switches=30 ext_frag=0.576 largest_free=441MiB | churn: 7 PA regions (largest 54 MiB), 19 VA+PA (largest 54 MiB)  infer: 19 PA regions (largest 1288 MiB), 49 VA+PA (largest 1076 MiB)  train: 15 PA regions (largest 3152 MiB), 39 VA+PA (largest 2976 MiB)
+[20261106_204416] switches=28 ext_frag=0.667 largest_free=194MiB | churn: 10 PA regions (largest 230 MiB), 28 VA+PA (largest 62 MiB)  infer: 19 PA regions (largest 1288 MiB), 49 VA+PA (largest 1076 MiB)  train: 13 PA regions (largest 3152 MiB), 32 VA+PA (largest 2976 MiB)
+[20261106_204527] switches=31 ext_frag=0.694 largest_free=251MiB | churn: 9 PA regions (largest 128 MiB), 23 VA+PA (largest 64 MiB)  infer: 19 PA regions (largest 1288 MiB), 49 VA+PA (largest 1076 MiB)  train: 14 PA regions (largest 3152 MiB), 33 VA+PA (largest 2976 MiB)
+[20261106_204631] switches=35 ext_frag=0.721 largest_free=194MiB | churn: 14 PA regions (largest 154 MiB), 28 VA+PA (largest 60 MiB)  infer: 19 PA regions (largest 1288 MiB), 49 VA+PA (largest 1076 MiB)  train: 17 PA regions (largest 3152 MiB), 37 VA+PA (largest 2976 MiB)
+[20261106_204741] switches=35 ext_frag=0.490 largest_free=383MiB | churn: 9 PA regions (largest 164 MiB), 26 VA+PA (largest 60 MiB)  infer: 19 PA regions (largest 1288 MiB), 49 VA+PA (largest 1076 MiB)  train: 16 PA regions (largest 3152 MiB), 40 VA+PA (largest 2976 MiB)
+[20261106_204850] switches=36 ext_frag=0.575 largest_free=335MiB | churn: 7 PA regions (largest 212 MiB), 24 VA+PA (largest 64 MiB)  infer: 19 PA regions (largest 1288 MiB), 49 VA+PA (largest 1076 MiB)  train: 17 PA regions (largest 3152 MiB), 38 VA+PA (largest 2976 MiB)
+--duration 720s reached: final snapshot, then stopping tenants
+[20261106_204913] switches=30 ext_frag=0.593 largest_free=279MiB | churn: 7 PA regions (largest 268 MiB), 26 VA+PA (largest 64 MiB)  infer: 19 PA regions (largest 1288 MiB), 49 VA+PA (largest 1076 MiB)  train: 14 PA regions (largest 3152 MiB), 37 VA+PA (largest 2976 MiB)
+train: stopped
+infer: stopped
+churn: stopped
+results in /home/hari/llm/mt_out/realistic_train_infer_churn

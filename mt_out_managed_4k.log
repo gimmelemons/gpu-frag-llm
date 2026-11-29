@@ -1,0 +1,10 @@
+launched train (pid 14758): train.py --steps 1000000 --dump-every 25 --grad-ckpt --mem-frac 0.55
+[20261106_231003] switches=1 ext_frag=0.114 largest_free=2554MiB | train: 14 PA regions (largest 1024 MiB), 170 VA+PA (largest 444 MiB)
+launched infer (pid 14883): qwen.py --model Qwen/Qwen2.5-1.5B-Instruct --requests 1000000 --max-batch 2 --max-prompt 1024 --mem-frac 0.28
+[20261106_231116] switches=23 ext_frag=0.202 largest_free=1665MiB | infer: 22 PA regions (largest 542 MiB), 73 VA+PA (largest 76 MiB)  train: 16 PA regions (largest 1024 MiB), 153 VA+PA (largest 444 MiB)
+launched churn (pid 14926): churn.py --budget-mib 300 --max-mib 64 --steps 100000000 --mem-frac 0.12
+[20261106_231240] switches=23 ext_frag=0.202 largest_free=1665MiB | churn: 0 PA regions (largest 0 MiB), 0 VA+PA (largest 0 MiB)  infer: 22 PA regions (largest 542 MiB), 73 VA+PA (largest 76 MiB)  train: 16 PA regions (largest 1024 MiB), 153 VA+PA (largest 444 MiB)
+[20261106_231357] switches=23 ext_frag=0.202 largest_free=1665MiB | churn: 0 PA regions (largest 0 MiB), 0 VA+PA (largest 0 MiB)  infer: 22 PA regions (largest 542 MiB), 73 VA+PA (largest 76 MiB)  train: 16 PA regions (largest 1024 MiB), 153 VA+PA (largest 444 MiB)
+[20261106_231513] switches=23 ext_frag=0.202 largest_free=1665MiB | churn: 0 PA regions (largest 0 MiB), 0 VA+PA (largest 0 MiB)  infer: 22 PA regions (largest 542 MiB), 73 VA+PA (largest 76 MiB)  train: 16 PA regions (largest 1024 MiB), 153 VA+PA (largest 444 MiB)
+[20261106_231630] switches=23 ext_frag=0.202 largest_free=1665MiB | churn: 0 PA regions (largest 0 MiB), 0 VA+PA (largest 0 MiB)  infer: 22 PA regions (largest 542 MiB), 73 VA+PA (largest 76 MiB)  train: 16 PA regions (largest 1024 MiB), 153 VA+PA (largest 444 MiB)
+[20261106_231754] switches=23 ext_frag=0.202 largest_free=1665MiB | churn: 0 PA regions (largest 0 MiB), 0 VA+PA (largest 0 MiB)  infer: 22 PA regions (largest 542 MiB), 73 VA+PA (largest 76 MiB)  train: 16 PA regions (largest 1024 MiB), 153 VA+PA (largest 444 MiB)
